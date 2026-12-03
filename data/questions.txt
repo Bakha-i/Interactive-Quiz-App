@@ -1,0 +1,30 @@
+mcq001|Paris|What is the capital of France?|London|Berlin|Paris|Madrid
+mcq002|Mars|Which planet is known as the Red Planet?|Mars|Venus|Jupiter|Saturn
+mcq003|William Shakespeare|Who wrote 'Hamlet'?|Charles Dickens|William Shakespeare|Mark Twain|Jane Austen
+mcq004|Blue Whale|What is the largest mammal on Earth?|Elephant|Blue Whale|Giraffe|Shark
+mcq005|Au|What is the chemical symbol for gold?|Ag|Fe|Au|Pb
+mcq006|Calcium|Which mineral is said to keep bones strong?|Iron|Calcium|Potassium|Zinc
+mcq007|Diamond|What is the hardest natural substance on Earth?|Gold|Iron|Diamond|Quartz
+mcq008|Pacific Ocean|Which ocean is the largest?|Atlantic Ocean|Indian Ocean|Arctic Ocean|Pacific Ocean
+mcq009|7|How many continents are there on Earth?|5|6|7|8
+mcq010|1912|In what year did the Titanic sink?|1905|1912|1920|1898
+mcq011|Alexander Fleming|Who discovered penicillin?|Marie Curie|Alexander Fleming|Louis Pasteur|Isaac Newton
+mcq012|Tokyo|What is the most populated city in the world?|New York|Beijing|Tokyo|Delhi
+mcq013|8|How many legs does a spider have?|6|8|10|12
+mcq014|Vatican City|What is the smallest country in the world?|Monaco|Vatican City|Malta|San Marino
+mcq015|Yen|What is the currency of Japan?|Yuan|Won|Yen|Ringgit
+tf001|False|The Earth is flat.|TF
+tf002|True|Water boils at 100 degrees Celsius at sea level.|TF
+tf003|True|A standard week has 7 days.|TF
+tf004|False|Lightning never strikes the same place twice.|TF
+tf005|False|The Great Wall of China is visible from space with the naked eye.|TF
+tf006|True|Tomatoes are technically fruits.|TF
+tf007|False|Mount Everest is the tallest mountain in the solar system.|TF
+tf008|True|Humans share about 50% of their DNA with bananas.|TF
+tf009|False|The capital of Australia is Sydney.|TF
+tf010|False|Oxygen is the most abundant element in the Earth's atmosphere.|TF
+tf011|True|The first modern Olympic Games were held in Athens, Greece.|TF
+tf012|True|Sound travels faster in water than in air.|TF
+tf013|False|Goldfish only have a three-second memory.|TF
+tf014|True|Venus is the hottest planet in our solar system.|TF
+tf015|False|Bats are entirely blind.|TF

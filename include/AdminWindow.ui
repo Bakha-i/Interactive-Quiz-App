@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>AdminWindowClass</class>
+ <widget class="QMainWindow" name="AdminWindowClass">
+  <property name="geometry"><rect><x>0</x><y>0</y><width>600</width><height>580</height></rect></property>
+  <property name="windowTitle"><string>Admin Panel</string></property>
+  <widget class="QWidget" name="centralWidget">
+   <layout class="QVBoxLayout" name="verticalLayout">
+    <item>
+     <widget class="QTabWidget" name="tabWidget">
+      <property name="currentIndex"><number>0</number></property>
+      <widget class="QWidget" name="tabQuestions">
+       <attribute name="title"><string>Quiz Questions</string></attribute>
+       <layout class="QVBoxLayout" name="vbox1">
+        <item><widget class="QListWidget" name="listQuestions"/></item>
+        <item><widget class="QPushButton" name="btnDelete"><property name="text"><string>Delete Selected Question</string></property></widget></item>
+        <item><widget class="QComboBox" name="comboType"/></item>
+        <item><widget class="QLineEdit" name="lineId"><property name="placeholderText"><string>Unique ID (e.g., q101)</string></property></widget></item>
+        <item><widget class="QLineEdit" name="lineQuestion"><property name="placeholderText"><string>Question Text</string></property></widget></item>
+        <item><widget class="QLineEdit" name="lineCorrect"><property name="placeholderText"><string>Correct Answer (Must exactly match one option below)</string></property></widget></item>
+        <item><widget class="QLineEdit" name="lineA"><property name="placeholderText"><string>Option A</string></property></widget></item>
+        <item><widget class="QLineEdit" name="lineB"><property name="placeholderText"><string>Option B</string></property></widget></item>
+        <item><widget class="QLineEdit" name="lineC"><property name="placeholderText"><string>Option C</string></property></widget></item>
+        <item><widget class="QLineEdit" name="lineD"><property name="placeholderText"><string>Option D</string></property></widget></item>
+        <item><widget class="QPushButton" name="btnAdd"><property name="text"><string>Add New Question</string></property></widget></item>
+       </layout>
+      </widget>
+      <widget class="QWidget" name="tabUsers">
+       <attribute name="title"><string>User Management</string></attribute>
+       <layout class="QVBoxLayout" name="vbox2">
+        <item><widget class="QListWidget" name="listUsers"/></item>
+        
+        <item>
+         <layout class="QHBoxLayout" name="hboxEdit">
+          <item><widget class="QLineEdit" name="lineEditUser"><property name="placeholderText"><string>New Username</string></property></widget></item>
+          <item><widget class="QLineEdit" name="lineEditPass"><property name="placeholderText"><string>New Password</string></property></widget></item>
+         </layout>
+        </item>
+        
+        <item><widget class="QPushButton" name="btnUpdateUser"><property name="text"><string>Update Selected User's Credentials</string></property></widget></item>
+        <item><widget class="QPushButton" name="btnResetUser"><property name="text"><string>Reset User Progress</string></property></widget></item>
+        <item><widget class="QPushButton" name="btnDeleteUser"><property name="text"><string>Delete User Account</string></property></widget></item>
+       </layout>
+      </widget>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
